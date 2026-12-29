@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+# Line endings are part of what these files test.
+test/files/*.csv -text

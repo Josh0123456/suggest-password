@@ -1,0 +1,12 @@
+# Password exports and vault backups must never be committed.
+*.csv
+!test/files/*.csv
+suggest-password-backup*.json
+
+# Keys and local settings
+*.pem
+*.crx
+*.zip
+.env*
+.claude/
+node_modules/

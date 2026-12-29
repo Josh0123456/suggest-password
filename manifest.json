@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Suggest Password",
+  "description": "Right-click to fill a strong random password, and keep it in an encrypted vault on your computer.",
+  "version": "0.3.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA2g0wpcVreIUHYNPaIiSRAzD1aYELPGnoBaOVAB6KZRPSZniojVnHH+wnu/EgZDeodKgKz0kdjZbyOkjqUDvMr/oRZJUBQZj7heh2z32vAxqIV++Cxz1Z9cbZEnOHVCDLtL19f2z6iM8oZA1jo6QOt6eXP6aiEHJYSpzjDgd00Orfjbc+EePBPXLh9p9HxbLExElwWXfPKpnbXFKgug6fNeZheyFKkUlT+/LXHKhWfqeotfecYwip29wdlvtzKTcHDO+jCk176lZTh8jV+k3jJHpC1Z6A+9YCVrAZr+T4aYr6g9VgESruIDHSeDlyfb88CtAjSPyvFPu5R0CfRBxC8wIDAQAB",
+  "minimum_chrome_version": "140",
+  "permissions": ["activeTab", "alarms", "contextMenus", "scripting", "storage"],
+  "background": { "service_worker": "src/background.js", "type": "module" },
+  "action": { "default_title": "Open your vault", "default_popup": "src/vault.html" },
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
+}

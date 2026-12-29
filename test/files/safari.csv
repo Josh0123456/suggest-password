@@ -1,0 +1,18 @@
+Title,URL,Username,Password,Notes,OTPAuth
+shop.example,https://shop.example/login,ann@mail.test,Simple-Pass-123,,
+bank.example,https://bank.example/,ann,"com,ma ""quoted"" 'single'",,
+forum.example,"https://forum.example/signin?next=/a,b",Ünï Çødé,pässwörd-日本語-🔑,,
+notes.example,https://notes.example/,bob,p4ss with spaces,"A note, with a comma
+and a ""second"" line",
+old.example,http://old.example/,carl,old-http-site,,
+video.example,https://www.video.example/,dora,www-pass,,
+192.168.1.1,http://192.168.1.1/,admin,router!,,
+localhost,http://localhost:3000/,dev,local-dev,,
+noname.example,https://noname.example/,,only-a-password,,
+twice.example,https://twice.example/a,eve,same-pass,,
+twice.example,https://twice.example/b,eve,same-pass,,
+two.example,https://two.example/x,fay,first-one,,
+two.example,https://two.example/y,fay,second-one,,
+sum.example,https://sum.example/,=cmd,=1+1,,
+empty.example,https://empty.example/,hal,,,
+com.app.example,android://hash==@com.app.example/,gus,app-pass,,
